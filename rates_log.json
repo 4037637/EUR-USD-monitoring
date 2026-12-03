@@ -21628,6 +21628,11 @@
       "rate": 1.0821,
       "timestamp": "03.12.2026 18:15:36",
       "alert_sent": false
+    },
+    {
+      "rate": 1.0819,
+      "timestamp": "03.12.2026 18:30:50",
+      "alert_sent": false
     }
   ]
 }

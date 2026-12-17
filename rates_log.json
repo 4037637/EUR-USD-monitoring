@@ -23833,6 +23833,11 @@
       "rate": 1.0716,
       "timestamp": "17.12.2026 18:45:28",
       "alert_sent": false
+    },
+    {
+      "rate": 1.0718,
+      "timestamp": "17.12.2026 19:00:51",
+      "alert_sent": false
     }
   ]
 }

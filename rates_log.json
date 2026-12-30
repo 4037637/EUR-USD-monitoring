@@ -25678,6 +25678,11 @@
       "rate": 1.0613,
       "timestamp": "30.12.2026 12:15:28",
       "alert_sent": false
+    },
+    {
+      "rate": 1.0611,
+      "timestamp": "30.12.2026 12:30:54",
+      "alert_sent": false
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "last_alert": {
-    "rate": 1.0612,
-    "timestamp": "30.12.2026 14:45:31"
+    "rate": 1.0622,
+    "timestamp": "30.12.2026 17:00:44"
   },
   "history": [
     {
@@ -25768,6 +25768,11 @@
       "rate": 1.0617,
       "timestamp": "30.12.2026 16:45:33",
       "alert_sent": false
+    },
+    {
+      "rate": 1.0622,
+      "timestamp": "30.12.2026 17:00:44",
+      "alert_sent": true
     }
   ]
 }

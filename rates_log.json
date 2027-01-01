@@ -26153,6 +26153,11 @@
       "rate": 1.0552,
       "timestamp": "01.01.2027 14:00:38",
       "alert_sent": false
+    },
+    {
+      "rate": 1.0552,
+      "timestamp": "01.01.2027 14:15:23",
+      "alert_sent": false
     }
   ]
 }
